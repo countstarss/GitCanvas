@@ -1,0 +1,76 @@
+:root {
+  --gc-bg: #05080a;
+  --gc-panel: #09110d;
+  --gc-panel-alt: #0d1713;
+  --gc-text: #d9ffe5;
+  --gc-muted: #78b090;
+  --gc-accent: #7effa4;
+  --gc-border: #1a3529;
+  --gc-danger: #ff7b68;
+
+  font-family:
+    'IBM Plex Mono',
+    'JetBrains Mono',
+    'Cascadia Code',
+    'Fira Code',
+    monospace;
+  line-height: 1.45;
+  font-weight: 400;
+  color: var(--gc-text);
+  background: var(--gc-bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  height: 100%;
+  background: var(--gc-bg);
+  overflow: hidden;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  height: 100%;
+  min-height: 100svh;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at top, color-mix(in srgb, var(--gc-accent) 10%, transparent), transparent 24%),
+    linear-gradient(180deg, color-mix(in srgb, var(--gc-panel) 88%, var(--gc-bg)), var(--gc-bg));
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  color: inherit;
+}
+
+a {
+  color: inherit;
+}
+
+code,
+pre {
+  font-family:
+    'IBM Plex Mono',
+    'JetBrains Mono',
+    'Cascadia Code',
+    monospace;
+}
+
+#root {
+  height: 100%;
+  min-height: 100svh;
+  overflow: hidden;
+}
