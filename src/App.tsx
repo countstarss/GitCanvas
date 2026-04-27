@@ -52,6 +52,7 @@ function App() {
 
   return (
     <div className="app-shell">
+      <h1 className="sr-only">GitCanvas：中文 Git 可视化学习工具</h1>
       <main className="workspace">
         <CanvasPanel scene={scene} />
         <TerminalPanel

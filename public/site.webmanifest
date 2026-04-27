@@ -1,0 +1,20 @@
+{
+  "name": "GitCanvas - 中文 Git 可视化学习工具",
+  "short_name": "GitCanvas",
+  "description": "面向初学者的中文 Git 可视化学习工具，在浏览器里练习 Git 命令并观察分支图变化。",
+  "lang": "zh-CN",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#05080a",
+  "theme_color": "#7effa4",
+  "categories": ["education", "developer", "productivity"],
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

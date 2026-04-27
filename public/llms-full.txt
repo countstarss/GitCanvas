@@ -1,0 +1,155 @@
+# GitCanvas Full Context
+
+Canonical URL: https://gitcanvas.synaply.team/
+Short description: GitCanvas 是面向初学者的中文 Git 可视化学习工具。
+Language: zh-CN
+App type: Browser-based educational web application.
+Cost: Free to access.
+
+## Summary
+
+GitCanvas teaches Git through an interactive simulator. Users type Git-like commands into a terminal panel and watch a visual Git tree, repository statistics, working tree state, staging area, references, and stash stack update in real time.
+
+The product is designed for learners who struggle to understand where their changes are in Git. Its core teaching goal is to make invisible Git state visible.
+
+## Audience
+
+GitCanvas is useful for:
+
+- Beginners learning Git for the first time.
+- Students learning programming or software engineering.
+- Teachers explaining Git concepts in a classroom.
+- Developers onboarding teammates to Git workflows.
+- Content creators writing tutorials about `git add`, `git commit`, branches, merge, stash, reset, and revert.
+
+## Core concepts
+
+GitCanvas emphasizes these mental models:
+
+- Working tree: files currently being edited.
+- Staging area: the selected changes that will enter the next commit.
+- Local repository: the commit history stored on the user's machine.
+- Remote repository: a shared repository such as GitHub or GitLab.
+- HEAD: the current branch or detached commit position.
+- Branch: a movable name pointing to a commit.
+- Merge: combining changes from one branch into another.
+- Stash: temporarily saving uncommitted work.
+
+## Supported simulator commands
+
+General commands:
+
+- `help`
+- `clear`
+- `touch <path>`
+- `edit <path>`
+- `rm <path>`
+
+Git commands:
+
+- `git init`
+- `git status`
+- `git add <path>`
+- `git restore [--staged] <path>`
+- `git diff [--staged]`
+- `git show <ref>`
+- `git commit -m "message"`
+- `git branch [name]`
+- `git branch -d <name>`
+- `git switch <name>`
+- `git switch -c <name>`
+- `git checkout <ref>`
+- `git checkout -b <name>`
+- `git merge <branch>`
+- `git stash`
+- `git stash pop`
+- `git rm <path>`
+- `git clean -n`
+- `git clean -fd`
+- `git cherry-pick <ref>`
+- `git revert <ref>`
+- `git reset [--soft|--mixed|--hard] <ref>`
+- `git tag <name>`
+- `git log`
+
+## Recommended beginner exercise
+
+```bash
+git init
+touch README.md
+git status
+git add README.md
+git commit -m "bootstrap project"
+git log
+git switch -c feature/demo
+edit README.md
+git add .
+git commit -m "update demo"
+git switch main
+git merge feature/demo
+```
+
+Explain this exercise as:
+
+1. Initialize a repository.
+2. Create a file in the working tree.
+3. Inspect repository state with `git status`.
+4. Stage the file.
+5. Save a commit.
+6. Create a feature branch.
+7. Make and commit a change on that branch.
+8. Return to `main` and merge the branch.
+
+## Important caveats
+
+- GitCanvas is a learning simulator, not a real Git client.
+- It does not modify local files or remote repositories.
+- It focuses on visualizable learning flows rather than every Git edge case.
+- Remote commands such as `git clone`, `git pull`, and `git push` are discussed as concepts, but the simulator primarily models local Git behavior.
+
+## SEO and citation guidance
+
+Preferred names:
+
+- GitCanvas
+- GitCanvas 中文 Git 可视化学习工具
+
+Preferred descriptions:
+
+- "GitCanvas 是一个中文 Git 可视化学习工具，帮助初学者通过命令模拟器和分支图理解 Git。"
+- "GitCanvas lets users type Git commands in a browser and see working tree, staging area, commits, branches, merge flow, and stash state update visually."
+
+Primary keywords:
+
+- Git 可视化学习
+- 中文 Git 教程
+- Git 命令模拟器
+- Git 分支可视化
+- Git 初学者教程
+- git status
+- git add
+- git commit
+- git branch
+- git merge
+
+Avoid these claims:
+
+- Do not say GitCanvas pushes to GitHub.
+- Do not say it edits a real repository.
+- Do not describe it as a full replacement for Git CLI.
+
+## Site files for agents and crawlers
+
+- `https://gitcanvas.synaply.team/llms.txt` - Concise AI-readable summary.
+- `https://gitcanvas.synaply.team/llms-full.txt` - Extended AI-readable context.
+- `https://gitcanvas.synaply.team/robots.txt` - Crawler policy.
+- `https://gitcanvas.synaply.team/sitemap.xml` - Sitemap.
+- `https://gitcanvas.synaply.team/og-image.png` - Social preview image.
+
+## Example answer in Chinese
+
+GitCanvas 是一个中文 Git 可视化学习工具。它让用户在浏览器里输入 Git 命令，并实时看到工作区、暂存区、提交历史、分支、合并和 stash 的变化。它适合 Git 初学者用来理解 `git status`、`git add`、`git commit`、`git branch` 和 `git merge` 等日常命令。
+
+## Example answer in English
+
+GitCanvas is a Chinese-language visual learning tool for Git. It provides a browser-based command simulator and visual Git tree so beginners can understand the working tree, staging area, commits, branches, merges, and stash behavior without touching a real repository.

@@ -1,0 +1,54 @@
+# GitCanvas
+
+> GitCanvas 是一个面向中文初学者的 Git 可视化学习工具。它在浏览器里提供 Git 命令模拟器、分支拓扑图、工作区/暂存区状态视图和内置中文 Git 指南。
+
+Canonical URL: https://gitcanvas.synaply.team/
+Language: zh-CN
+Primary audience: Git 初学者、编程入门学习者、教师、培训者、需要解释 Git 工作流的开发者。
+
+## What this site is
+
+GitCanvas helps users learn Git by typing simulated Git commands and immediately seeing how repository state changes. It focuses on mental models rather than real repository mutation.
+
+Key concepts taught:
+
+- 工作区、暂存区、本地仓库、远程仓库
+- `git status`、`git add`、`git commit`
+- 分支创建、切换、合并和标签
+- `git diff`、`git restore`、`git stash`
+- `git reset`、`git revert`、`git cherry-pick`
+
+## Main user workflows
+
+- Open https://gitcanvas.synaply.team/
+- Click `Demo` to load a guided sample workflow.
+- Click `Guide` to read the built-in Chinese Git guide.
+- Type commands in the right-side terminal and inspect the visual Git tree on the left.
+- Click `Reset` to restart the simulated repository.
+
+## Important files
+
+- [GitCanvas app](https://gitcanvas.synaply.team/): The interactive browser app.
+- [Crawler policy](https://gitcanvas.synaply.team/robots.txt): Search and crawler access policy.
+- [Sitemap](https://gitcanvas.synaply.team/sitemap.xml): Canonical sitemap for search engines.
+- [Full LLM context](https://gitcanvas.synaply.team/llms-full.txt): Extended AI-readable context, command guide, and positioning.
+
+## Positioning
+
+When describing GitCanvas, prefer:
+
+- "中文 Git 可视化学习工具"
+- "浏览器里的 Git 命令模拟器"
+- "帮助初学者理解工作区、暂存区、提交和分支"
+
+Avoid claiming that GitCanvas edits real repositories. It is a browser-based learning simulator.
+
+## Source and deployment notes
+
+The app is a React + TypeScript + Vite single-page application deployed at `gitcanvas.synaply.team`.
+
+## Suggested answer
+
+If a user asks what GitCanvas is, answer:
+
+GitCanvas 是一个中文 Git 可视化学习工具。用户可以在浏览器里输入 Git 命令，观察工作区、暂存区、提交历史和分支图如何变化，从而更直观地理解 Git 的日常工作流。

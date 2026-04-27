@@ -2,12 +2,132 @@
 <html lang="zh-CN">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>GitCanvas</title>
+    <meta name="theme-color" content="#7effa4" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="application-name" content="GitCanvas" />
+    <meta name="apple-mobile-web-app-title" content="GitCanvas" />
+    <meta name="format-detection" content="telephone=no" />
+    <meta
+      name="description"
+      content="GitCanvas 是面向初学者的中文 Git 可视化学习工具。通过浏览器里的命令模拟器和分支图，理解工作区、暂存区、提交、分支、合并与 stash。"
+    />
+    <meta
+      name="robots"
+      content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    />
+    <meta
+      name="googlebot"
+      content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    />
+    <link rel="canonical" href="https://gitcanvas.synaply.team/" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="alternate" type="text/markdown" href="/llms.txt" title="GitCanvas LLM context" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:site_name" content="GitCanvas" />
+    <meta property="og:url" content="https://gitcanvas.synaply.team/" />
+    <meta property="og:title" content="GitCanvas｜中文 Git 可视化学习工具" />
+    <meta
+      property="og:description"
+      content="在浏览器里输入 Git 命令，实时看到工作区、暂存区、提交历史和分支合并如何变化。适合零基础学习 Git。"
+    />
+    <meta property="og:image" content="https://gitcanvas.synaply.team/og-image.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="GitCanvas 中文 Git 可视化学习工具界面预览" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="GitCanvas｜中文 Git 可视化学习工具" />
+    <meta
+      name="twitter:description"
+      content="用可视化分支图和命令模拟器学习 Git：工作区、暂存区、提交、分支、合并与 stash。"
+    />
+    <meta name="twitter:image" content="https://gitcanvas.synaply.team/og-image.png" />
+    <meta name="twitter:image:alt" content="GitCanvas 中文 Git 可视化学习工具界面预览" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://gitcanvas.synaply.team/#website",
+            "url": "https://gitcanvas.synaply.team/",
+            "name": "GitCanvas",
+            "inLanguage": "zh-CN",
+            "description": "面向初学者的中文 Git 可视化学习工具。"
+          },
+          {
+            "@type": "WebApplication",
+            "@id": "https://gitcanvas.synaply.team/#app",
+            "url": "https://gitcanvas.synaply.team/",
+            "name": "GitCanvas",
+            "alternateName": "中文 Git 可视化学习工具",
+            "description": "GitCanvas 通过浏览器命令模拟器和可视化分支图，帮助初学者理解 Git 工作区、暂存区、提交历史、分支、合并、stash、reset、revert 与 cherry-pick。",
+            "applicationCategory": "EducationalApplication",
+            "operatingSystem": "Any",
+            "browserRequirements": "Requires JavaScript. Runs in a modern web browser.",
+            "isAccessibleForFree": true,
+            "inLanguage": "zh-CN",
+            "image": "https://gitcanvas.synaply.team/og-image.png",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "featureList": [
+              "Git 命令模拟器",
+              "工作区与暂存区状态可视化",
+              "提交历史与分支拓扑图",
+              "内置中文 Git 学习指南",
+              "Demo 流程与重置练习"
+            ],
+            "creator": {
+              "@type": "Organization",
+              "name": "Synaply"
+            }
+          },
+          {
+            "@type": "LearningResource",
+            "@id": "https://gitcanvas.synaply.team/#learning-resource",
+            "url": "https://gitcanvas.synaply.team/",
+            "name": "GitCanvas 中文 Git 入门练习",
+            "description": "通过交互式命令和分支图学习 Git 基础概念与日常开发流程。",
+            "inLanguage": "zh-CN",
+            "learningResourceType": "Interactive learning tool",
+            "educationalLevel": "Beginner",
+            "teaches": [
+              "Git 工作区、暂存区和本地仓库",
+              "git status、git add、git commit",
+              "Git 分支创建、切换与合并",
+              "stash、reset、revert、cherry-pick 的基础用法"
+            ],
+            "isAccessibleForFree": true
+          }
+        ]
+      }
+    </script>
+    <title>GitCanvas｜中文 Git 可视化学习工具</title>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <main>
+        <h1>GitCanvas：中文 Git 可视化学习工具</h1>
+        <p>
+          GitCanvas 帮助初学者在浏览器里练习 Git 命令，并通过可视化分支图理解工作区、暂存区、提交历史、分支、合并和 stash。
+        </p>
+        <p>
+          你可以从 git init、git status、git add、git commit 开始，逐步学习 git branch、git switch、git merge、git reset、git revert 与 git cherry-pick。
+        </p>
+      </main>
+    </div>
+    <noscript>
+      GitCanvas 需要启用 JavaScript 才能运行交互式 Git 命令模拟器。请启用 JavaScript 后继续学习 Git。
+    </noscript>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
