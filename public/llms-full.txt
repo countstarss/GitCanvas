@@ -140,6 +140,11 @@ Avoid these claims:
 
 ## Site files for agents and crawlers
 
+- `https://gitcanvas.synaply.team/blog` - Blog index with Chinese Git learning notes.
+- `https://gitcanvas.synaply.team/blog/git-status` - Article about using `git status`.
+- `https://gitcanvas.synaply.team/blog/git-add` - Article about `git add` and the staging area.
+- `https://gitcanvas.synaply.team/blog/git-branch-git-merge` - Article about branches and merges.
+- `https://gitcanvas.synaply.team/blog/ssh-local-remote-setup` - Article about configuring SSH keys and connecting from a local machine to a remote server.
 - `https://gitcanvas.synaply.team/llms.txt` - Concise AI-readable summary.
 - `https://gitcanvas.synaply.team/llms-full.txt` - Extended AI-readable context.
 - `https://gitcanvas.synaply.team/robots.txt` - Crawler policy.

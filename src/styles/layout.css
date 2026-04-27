@@ -1,0 +1,214 @@
+.app-shell {
+  position: relative;
+  min-height: 100svh;
+  color: var(--gc-text);
+  overflow: hidden;
+}
+
+.app-shell--blog {
+  height: 100svh;
+  overflow: auto;
+}
+
+.app-shell::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at top left, color-mix(in srgb, var(--gc-accent) 12%, transparent), transparent 34%),
+    radial-gradient(circle at bottom right, color-mix(in srgb, var(--gc-accent) 7%, transparent), transparent 32%);
+  pointer-events: none;
+  opacity: 0.9;
+}
+
+.app-shell::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(
+    180deg,
+    transparent 0,
+    transparent 2px,
+    color-mix(in srgb, var(--gc-accent) 5%, transparent) 3px,
+    transparent 4px
+  );
+  mix-blend-mode: screen;
+  opacity: 0.12;
+  pointer-events: none;
+}
+
+.workspace {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) minmax(390px, 0.95fr);
+  height: 100svh;
+  min-height: 100svh;
+  overflow: hidden;
+}
+
+.canvas-panel,
+.terminal-panel {
+  min-width: 0;
+  min-height: 0;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.canvas-panel {
+  border-right: 1px solid color-mix(in srgb, var(--gc-border) 86%, transparent);
+}
+
+.panel-block {
+  position: relative;
+  border: 1px solid var(--gc-border);
+  background:
+    linear-gradient(180deg, color-mix(in srgb, var(--gc-panel-alt) 92%, transparent), color-mix(in srgb, var(--gc-panel) 96%, transparent)),
+    var(--gc-panel);
+  box-shadow:
+    inset 0 0 0 1px color-mix(in srgb, var(--gc-accent) 8%, transparent),
+    0 0 26px color-mix(in srgb, var(--gc-accent) 6%, transparent);
+  overflow: hidden;
+}
+
+.panel-block::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(
+    180deg,
+    transparent 0,
+    transparent 22px,
+    color-mix(in srgb, var(--gc-accent) 3%, transparent) 23px,
+    transparent 24px
+  );
+  opacity: 0.35;
+  pointer-events: none;
+}
+
+.workspace-bar {
+  padding: 14px 16px;
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  align-items: flex-start;
+}
+
+.bar-title,
+.bar-meta,
+.stat-card,
+.section-header,
+.command-form,
+.settings-panel,
+.utility-panel,
+.terminal-window,
+.ascii-canvas-wrap {
+  position: relative;
+  z-index: 1;
+}
+
+.bar-title {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.eyebrow {
+  margin: 0;
+  color: var(--gc-accent);
+  font-size: 11px;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+}
+
+.ascii-logo {
+  margin: 0;
+  color: var(--gc-accent);
+  font-size: 11px;
+  line-height: 1.05;
+  text-shadow: 0 0 12px color-mix(in srgb, var(--gc-accent) 24%, transparent);
+}
+
+.bar-meta {
+  display: grid;
+  gap: 6px;
+  color: var(--gc-muted);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  text-align: right;
+}
+
+.terminal-head h2 {
+  margin: 0;
+  font-size: 20px;
+  line-height: 1;
+  letter-spacing: 0.04em;
+  font-weight: 500;
+}
+
+.stats-strip {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.stat-card {
+  min-height: 80px;
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.stat-card span {
+  color: var(--gc-muted);
+  font-size: 11px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+.stat-card strong {
+  color: var(--gc-text);
+  font-size: 15px;
+  line-height: 1.35;
+  word-break: break-word;
+}
+
+.canvas-board,
+.terminal-window,
+.utility-drawer {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.canvas-board {
+  flex: 1;
+}
+
+.section-header {
+  padding: 10px 12px;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: center;
+  border-bottom: 1px solid var(--gc-border);
+  color: var(--gc-muted);
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.section-header--canvas {
+  flex-wrap: wrap;
+}
+
+.section-copy {
+  display: grid;
+  gap: 4px;
+}
+

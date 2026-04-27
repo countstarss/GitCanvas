@@ -1,0 +1,100 @@
+
+@media (max-width: 1200px) {
+  .workspace {
+    grid-template-columns: 1fr;
+    grid-template-rows: minmax(0, 1fr) minmax(0, 1fr);
+  }
+
+  .canvas-panel {
+    border-right: 0;
+    border-bottom: 1px solid color-mix(in srgb, var(--gc-border) 86%, transparent);
+  }
+}
+
+@media (max-width: 840px) {
+  .canvas-panel,
+  .terminal-panel {
+    padding: 12px;
+  }
+
+  .workspace-bar,
+  .command-meta {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .bar-meta,
+  .action-row {
+    text-align: left;
+    justify-content: flex-start;
+  }
+
+  .stats-strip,
+  .theme-grid,
+  .git-tree-summary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .command-row {
+    grid-template-columns: 1fr;
+  }
+
+  .command-prompt {
+    display: none;
+  }
+
+  .guide-toolbar,
+  .guide-command-row {
+    grid-template-columns: 1fr;
+  }
+
+  .guide-count {
+    width: fit-content;
+  }
+
+  .guide-level-head {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .guide-level-head strong {
+    text-align: left;
+  }
+
+  .blog-shell {
+    padding: 16px;
+  }
+
+  .blog-topbar {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .blog-nav {
+    justify-content: flex-start;
+  }
+
+  .blog-list {
+    grid-template-columns: 1fr;
+  }
+
+  .blog-card {
+    min-height: 0;
+  }
+}
+
+@media (max-width: 640px) {
+  .stats-strip,
+  .theme-grid,
+  .git-tree-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .ascii-logo {
+    font-size: 9px;
+  }
+
+  .section-header--canvas {
+    align-items: flex-start;
+  }
+}

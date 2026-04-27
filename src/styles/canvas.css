@@ -1,0 +1,269 @@
+.ascii-canvas-wrap {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  padding: 14px;
+}
+
+.canvas-view {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+}
+
+.ascii-canvas {
+  margin: 0;
+  min-width: fit-content;
+  color: var(--gc-text);
+  font-size: 13px;
+  line-height: 1.45;
+  white-space: pre;
+  text-shadow: 0 0 8px color-mix(in srgb, var(--gc-accent) 12%, transparent);
+}
+
+.canvas-tablist {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.canvas-tablist button {
+  appearance: none;
+  border: 1px solid var(--gc-border);
+  background: color-mix(in srgb, var(--gc-panel-alt) 92%, transparent);
+  color: var(--gc-muted);
+  padding: 8px 12px;
+  cursor: pointer;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  font-size: 11px;
+  transition:
+    border-color 140ms ease,
+    color 140ms ease,
+    box-shadow 140ms ease,
+    background-color 140ms ease;
+}
+
+.canvas-tablist button:hover,
+.canvas-tablist button:focus-visible,
+.canvas-tablist button.is-active {
+  border-color: color-mix(in srgb, var(--gc-accent) 58%, var(--gc-border));
+  color: var(--gc-accent);
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--gc-accent) 18%, transparent);
+  outline: none;
+}
+
+.git-tree-view {
+  position: relative;
+  z-index: 1;
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 14px;
+}
+
+.git-tree-summary {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.git-tree-summary-card {
+  border: 1px solid color-mix(in srgb, var(--gc-border) 82%, transparent);
+  background: color-mix(in srgb, var(--gc-panel-alt) 90%, transparent);
+  padding: 12px;
+  display: grid;
+  gap: 8px;
+}
+
+.git-tree-summary-card span {
+  color: var(--gc-muted);
+  font-size: 11px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.git-tree-summary-card strong {
+  color: var(--gc-text);
+  font-size: 13px;
+  line-height: 1.5;
+  word-break: break-word;
+}
+
+.git-tree-legend {
+  margin: 0;
+  color: color-mix(in srgb, var(--gc-text) 70%, var(--gc-muted) 30%);
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.git-tree-scroll {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  border: 1px solid color-mix(in srgb, var(--gc-border) 78%, transparent);
+  background:
+    linear-gradient(180deg, color-mix(in srgb, var(--gc-panel-alt) 94%, transparent), color-mix(in srgb, var(--gc-panel) 96%, transparent)),
+    color-mix(in srgb, var(--gc-panel) 98%, transparent);
+}
+
+.git-tree-svg {
+  display: block;
+}
+
+.git-tree-axis-line {
+  stroke: color-mix(in srgb, var(--gc-accent) 24%, var(--gc-border));
+  stroke-width: 1;
+}
+
+.git-tree-axis-text {
+  fill: var(--gc-muted);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.git-tree-axis-text--right {
+  text-anchor: end;
+}
+
+.git-tree-row-focus {
+  fill: color-mix(in srgb, var(--gc-accent) 10%, transparent);
+}
+
+.git-tree-lane-line {
+  stroke: color-mix(in srgb, var(--gc-border) 84%, var(--gc-text) 16%);
+  stroke-width: 1.25;
+  stroke-dasharray: 6 8;
+}
+
+.git-tree-lane-pill {
+  fill: color-mix(in srgb, var(--gc-panel-alt) 96%, transparent);
+  stroke: color-mix(in srgb, var(--gc-border) 90%, var(--gc-text) 10%);
+}
+
+.git-tree-lane-pill.is-current {
+  fill: color-mix(in srgb, var(--gc-accent) 10%, var(--gc-panel-alt));
+  stroke: color-mix(in srgb, var(--gc-accent) 54%, var(--gc-border));
+}
+
+.git-tree-lane-pill.is-history {
+  fill: color-mix(in srgb, var(--gc-panel-alt) 76%, transparent);
+  stroke: color-mix(in srgb, var(--gc-border) 74%, var(--gc-muted) 26%);
+}
+
+.git-tree-lane-pill-text {
+  fill: var(--gc-text);
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.git-tree-edge {
+  fill: none;
+  stroke: color-mix(in srgb, var(--gc-text) 60%, var(--gc-border) 40%);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2.2;
+}
+
+.git-tree-edge.is-cross-lane {
+  stroke: color-mix(in srgb, var(--gc-accent) 44%, var(--gc-text) 56%);
+}
+
+.git-tree-edge.is-secondary {
+  stroke-dasharray: 6 8;
+}
+
+.git-tree-branch-link {
+  stroke: color-mix(in srgb, var(--gc-muted) 52%, var(--gc-border) 48%);
+  stroke-width: 1.5;
+  stroke-dasharray: 4 5;
+}
+
+.git-tree-branch-link.is-cross-lane {
+  stroke: color-mix(in srgb, var(--gc-accent) 44%, var(--gc-muted) 56%);
+}
+
+.git-tree-ref-pill {
+  fill: color-mix(in srgb, var(--gc-panel-alt) 96%, transparent);
+  stroke: color-mix(in srgb, var(--gc-muted) 72%, var(--gc-border));
+}
+
+.git-tree-ref-pill.is-current {
+  fill: color-mix(in srgb, var(--gc-accent) 16%, var(--gc-panel-alt));
+  stroke: color-mix(in srgb, var(--gc-accent) 66%, var(--gc-border));
+}
+
+.git-tree-ref-pill.is-detached {
+  fill: color-mix(in srgb, var(--gc-danger) 18%, var(--gc-panel-alt));
+  stroke: color-mix(in srgb, var(--gc-danger) 72%, var(--gc-border));
+}
+
+.git-tree-ref-pill-text,
+.git-tree-tag-pill-text {
+  fill: var(--gc-text);
+  font-size: 11px;
+  text-anchor: middle;
+}
+
+.git-tree-node-ring {
+  fill: color-mix(in srgb, var(--gc-panel) 90%, transparent);
+  stroke: color-mix(in srgb, var(--gc-border) 80%, var(--gc-text) 20%);
+  stroke-width: 2;
+}
+
+.git-tree-node-ring.is-head {
+  stroke: color-mix(in srgb, var(--gc-accent) 68%, var(--gc-border));
+}
+
+.git-tree-node-dot {
+  fill: color-mix(in srgb, var(--gc-text) 78%, var(--gc-accent) 22%);
+}
+
+.git-tree-node-dot.is-merge {
+  fill: color-mix(in srgb, var(--gc-accent) 64%, var(--gc-text) 36%);
+}
+
+.git-tree-node-card {
+  fill: color-mix(in srgb, var(--gc-panel-alt) 96%, transparent);
+  stroke: color-mix(in srgb, var(--gc-border) 84%, var(--gc-text) 16%);
+}
+
+.git-tree-node-card.is-head {
+  stroke: color-mix(in srgb, var(--gc-accent) 52%, var(--gc-border));
+}
+
+.git-tree-node-short {
+  fill: var(--gc-text);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.git-tree-node-message {
+  fill: color-mix(in srgb, var(--gc-text) 72%, var(--gc-muted) 28%);
+  font-size: 11px;
+}
+
+.git-tree-tag-pill {
+  fill: color-mix(in srgb, var(--gc-panel-alt) 94%, transparent);
+  stroke: color-mix(in srgb, var(--gc-accent) 34%, var(--gc-border));
+}
+
+.git-tree-callout-card {
+  fill: color-mix(in srgb, var(--gc-panel-alt) 96%, transparent);
+  stroke: color-mix(in srgb, var(--gc-accent) 30%, var(--gc-border));
+}
+
+.git-tree-callout-title {
+  fill: var(--gc-text);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.git-tree-callout-copy {
+  fill: color-mix(in srgb, var(--gc-text) 72%, var(--gc-muted) 28%);
+  font-size: 12px;
+}
+

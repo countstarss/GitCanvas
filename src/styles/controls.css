@@ -1,0 +1,52 @@
+.action-row,
+.preset-row,
+.macro-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.action-row {
+  justify-content: flex-end;
+}
+
+.action-row button,
+.action-row a,
+.command-row button,
+.preset-button,
+.macro-chip {
+  appearance: none;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 38px;
+  border: 1px solid var(--gc-border);
+  background: color-mix(in srgb, var(--gc-panel-alt) 88%, transparent);
+  color: var(--gc-text);
+  padding: 10px 12px;
+  cursor: pointer;
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 11px;
+  transition:
+    border-color 140ms ease,
+    box-shadow 140ms ease,
+    color 140ms ease,
+    background-color 140ms ease;
+}
+
+.action-row button:hover,
+.action-row a:hover,
+.action-row a:focus-visible,
+.command-row button:hover,
+.preset-button:hover,
+.macro-chip:hover,
+.action-row .is-active,
+.preset-button.is-active {
+  border-color: color-mix(in srgb, var(--gc-accent) 56%, var(--gc-border));
+  color: var(--gc-accent);
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--gc-accent) 18%, transparent);
+  outline: none;
+}
+

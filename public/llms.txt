@@ -21,6 +21,7 @@ Key concepts taught:
 ## Main user workflows
 
 - Open https://gitcanvas.synaply.team/
+- Open https://gitcanvas.synaply.team/blog to read Chinese Git learning notes.
 - Click `Demo` to load a guided sample workflow.
 - Click `Guide` to read the built-in Chinese Git guide.
 - Type commands in the right-side terminal and inspect the visual Git tree on the left.
@@ -29,6 +30,11 @@ Key concepts taught:
 ## Important files
 
 - [GitCanvas app](https://gitcanvas.synaply.team/): The interactive browser app.
+- [GitCanvas Blog](https://gitcanvas.synaply.team/blog): Chinese Git learning notes for beginners.
+- [git status 入门](https://gitcanvas.synaply.team/blog/git-status): How beginners should use `git status`.
+- [git add 和暂存区](https://gitcanvas.synaply.team/blog/git-add): How staging works before a commit.
+- [git branch 与 git merge](https://gitcanvas.synaply.team/blog/git-branch-git-merge): How to practice branches and merges safely.
+- [配置和连接本机-远程 SSH](https://gitcanvas.synaply.team/blog/ssh-local-remote-setup): How to configure SSH keys and connect from a local machine to a remote server.
 - [Crawler policy](https://gitcanvas.synaply.team/robots.txt): Search and crawler access policy.
 - [Sitemap](https://gitcanvas.synaply.team/sitemap.xml): Canonical sitemap for search engines.
 - [Full LLM context](https://gitcanvas.synaply.team/llms-full.txt): Extended AI-readable context, command guide, and positioning.

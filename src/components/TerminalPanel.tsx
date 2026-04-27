@@ -5,6 +5,7 @@ import {
   useState,
   type FormEvent,
   type KeyboardEvent,
+  type MouseEvent,
   type ReactNode,
   type RefObject,
 } from 'react'
@@ -32,6 +33,7 @@ interface TerminalPanelProps {
   onResetScene: () => void
   onThemeReplace: (palette: ThemePalette) => void
   onThemeUpdate: (key: ThemeKey, value: string) => void
+  onNavigate: (event: MouseEvent<HTMLAnchorElement>, href: string) => void
 }
 
 export function TerminalPanel({
@@ -42,6 +44,7 @@ export function TerminalPanel({
   onResetScene,
   onThemeReplace,
   onThemeUpdate,
+  onNavigate,
 }: TerminalPanelProps) {
   const [command, setCommand] = useState('')
   const [isSettingsOpen, setIsSettingsOpen] = useState(false)
@@ -203,6 +206,9 @@ export function TerminalPanel({
           >
             {isGuideOpen ? 'Back' : 'Guide'}
           </button>
+          <a href="/blog" onClick={(event) => onNavigate(event, '/blog')}>
+            Blog
+          </a>
         </div>
       </header>
 
